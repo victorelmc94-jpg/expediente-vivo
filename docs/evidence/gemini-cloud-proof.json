@@ -1,0 +1,39 @@
+{
+  "schema_version": "expediente-vivo-public-cloud-proof-v1",
+  "redacted": true,
+  "deployment": {
+    "agent_framework": "@google/adk 2.0.0",
+    "model": "gemini-3.7-flash",
+    "model_backend": "Vertex AI",
+    "compute": "Cloud Run",
+    "storage": "private Cloud Storage"
+  },
+  "cloud_run_runs": [
+    {
+      "run_id": "redacted-run-01",
+      "extractor_mode": "vertex-adk",
+      "model_usage": {"prompt_tokens": 2741, "candidate_tokens": 4905},
+      "critical_errors": 0,
+      "status": "PASS"
+    },
+    {
+      "run_id": "redacted-run-02",
+      "extractor_mode": "vertex-adk",
+      "model_usage": {"prompt_tokens": 2741, "candidate_tokens": 4905},
+      "critical_errors": 0,
+      "status": "PASS"
+    },
+    {
+      "run_id": "redacted-run-03",
+      "extractor_mode": "vertex-adk",
+      "model_usage": {"prompt_tokens": 2741, "candidate_tokens": 4905},
+      "critical_errors": 0,
+      "status": "PASS"
+    }
+  ],
+  "correlation": {
+    "keys": ["run_id", "model", "extractor_mode", "model_events", "usage_metadata"],
+    "event": "vertical_slice_completed"
+  },
+  "redaction_note": "Project, bucket, account, service-account, private URI and raw log identifiers are intentionally omitted."
+}
